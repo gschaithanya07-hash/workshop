@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="#about">Portfolio.</a>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#hobbies">Hobbies</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="section hero">
+      <div>
+        <p>Hello, World! 👋</p>
+        <span id="branch"></span>
+        <h1>I'm <span id="name"></span></h1>
+        <p id="bio"></p>
+
+        <a href="#projects" class="button">View Projects</a>
+        <a href="#hobbies" class="button">My Hobbies</a>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills & Tools</h2>
+      <div id="skillsList" class="skills-list"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+      <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <section id="hobbies" class="section">
+      <h2>Hobbies & Interests</h2>
+      <div id="hobbiesGrid" class="hobbies-grid"></div>
+
+      <input id="hobbyInput" placeholder="Example: 🎸 Guitar">
+      <button id="addHobbyButton">+ Add Hobby</button>
+      <p id="hobbyMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed by <span id="footerName"></span></p>
+    <a id="githubLink" href="#">GitHub</a>
+    <a id="linkedinLink" href="#">LinkedIn</a>
+    <p>© <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
